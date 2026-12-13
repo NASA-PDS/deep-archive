@@ -17,7 +17,7 @@ _BROWSE_LIDVID = f"{_BROWSE_LID}::3.0"
 
 def _md5(text: str) -> str:
     """Make a valid-looking MD5 digest from ``text``."""
-    return hashlib.md5(text.encode("utf-8")).hexdigest()
+    return hashlib.md5(text.encode("utf-8"), usedforsecurity=False).hexdigest()
 
 
 def _product(lidvid: str, name: str) -> dict[str, Any]:
